@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./External.css" />
+    <link rel="icon" href="./hosp-removebg-preview.png" type="image/png" />
+    <title>Patient Portal</title>
+    <style>
+      body {
+        background-color: rgb(236, 235, 235);
+      }
+    </style>
+  </head>
+  <body>
+
+
+    <!-- Header Section -->
+    <div class="px-3 py-2 text-bg-dark border-bottom">
+      <div class="container">
+        <div
+          class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"
+        >
+          <a
+            href="./index.html"
+            class="d-flex align-items-center my-2 my-lg-0 me-lg-auto text-white text-decoration-none"
+          >
+            <img src="./hosp-removebg-preview.png" alt="logo" width="120px" />
+            <i><b class="main">TEXAS HOSPITALS</b></i>
+          </a>
+          <ul
+            class="nav col-12 col-lg-auto my-2 justify-content-center my-md-0"
+          >
+            <li>
+              <a href="./index.html" class="nav-link text-white fs-5 fst-italic">About</a>
+            </li>
+            <li>
+              <a href="./specialities.html" class="nav-link text-white fs-5 fst-italic"
+                >Specialities</a
+              >
+            </li>
+            <li>
+              <a href="./patient portal.html" class="nav-link text-secondary fs-5 fst-italic"
+                >Patient Portal</a
+              >
+            </li>
+            <li>
+              <a href="./medicine.html" class="nav-link text-white fs-5 fst-italic"
+                >Medicines</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Contact Section -->
+    <section class="mt-5">
+      <div class="container py-4">
+        <div class="row">
+          <div class="col-md-4 col-lg-6">
+            <div>
+              <h3 class="mb-4 custom-text fs-3">Make an Appointment</h3>
+              <br />
+              <form>
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control form-control p-3 fs-5 bg-light"
+                    placeholder="Name"
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    id="email"
+                    class="form-control form-control p-3 fs-5 bg-light"
+                    placeholder="Email"
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <input
+                    type="tel"
+                    class="form-control form-control p-3 fs-5 bg-light"
+                    maxlength="10"
+                    id="number"
+                    placeholder="Phone"
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control form-control p-3 fs-5 bg-light"
+                    maxlength="10"
+                    id="number"
+                    placeholder="Location"
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <input
+                    type="tel"
+                    class="form-control form-control p-3 fs-5 bg-light"
+                    maxlength="10"
+                    id="number"
+                    placeholder="Specialities"
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <textarea
+                    class="form-control form-control p-3 fs-5 bg-light"
+                    placeholder="Address"
+                    id="address"
+                    rows="3"
+                    cols="4"
+                  ></textarea>
+                </div>
+
+                <a href="" class="appointment"
+                  ><button class="btn w-50">Submit</button></a
+                >
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer
+      class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top container-fluid"
+    >
+      <div class="col mb-3">
+        <a
+          href="/Hospitality/"
+          class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none"
+        >
+          <img src="./hosp-removebg-preview.png" alt="" width="100px" />
+          <p class="fs-3 fw-bold" style="color: rgb(43, 176, 197)">
+            <i>Texas Hospitals</i>
+          </p>
+        </a>
+      </div>
+
+      <div class="col mb-3"></div>
+
+      <div class="col mb-3">
+        <h5 class="custom-text">Patient & Visitor Information</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary"
+              >Visiting Hours</a
+            >
+          </li>
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary"
+              >Parking Information</a
+            >
+          </li>
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary"
+              >Patient Forms</a
+            >
+          </li>
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary"
+              >Accommodation</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <div class="col mb-3">
+        <h5 class="custom-text">Specialities</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary"
+              >Departments & Services</a
+            >
+          </li>
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary"
+              >Patient Resources</a
+            >
+          </li>
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary"
+              >Appointments</a
+            >
+          </li>
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary">FAQs</a>
+          </li>
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="col mb-3">
+        <h5 class="custom-text">Legal Info</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary"
+              >Privacy Policy</a
+            >
+          </li>
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary"
+              >Terms and conditions</a
+            >
+          </li>
+          <li class="nav-item mb-2">
+            <a href="#" class="nav-link p-0 text-body-secondary"
+              >Cookie Policy</a
+            >
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- popper.js hint: for making the effective tooltip and dropdown menu -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <!-- bootstrap.js -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

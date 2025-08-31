@@ -1,0 +1,72 @@
+.custom-featureicon {
+    background: linear-gradient(to top,rgb(80, 80, 120),rgb(43, 176, 197));
+    color: white;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    font-size: 25px;
+  }
+
+  .main{
+    color: rgb(43, 176, 197);
+    font-size: 30px;
+  }
+
+  .card {
+    transition: transform 0.3s ease;
+  }
+
+  .custom-sec{
+    margin-top: 30px;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+    box-shadow: 5px 5px 3px grey;
+  }
+
+  .custom-text{
+    color:rgb(40, 102, 147);
+    text-shadow: 1px px;
+  }
+
+  .custom-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .custom-image{
+    background: linear-gradient(to top, rgb(128, 128, 128, 0.3), rgba(255, 255, 255, 0.6)), url(https://cdn.pixabay.com/photo/2023/03/09/07/21/spine-surgeon-7839395_1280.jpg);
+    height:800px;
+    width: 100%;
+}
+
+.appointment button{
+  background-color:rgb(40, 102, 147);
+  color: white;
+  border: none;
+  padding: 10px 50px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  margin-top: 10px;
+}
+
+.appointment button:hover{
+ transform: translateY(-5px);
+ cursor: pointer;
+ background-color: white;
+ border: 1px solid  rgb(40, 102, 147);
+ color:rgb(40, 102, 147)
+}
+
+.highlit:hover{
+    color: rgb(43, 176, 197);
+}
+
